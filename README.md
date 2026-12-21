@@ -1,5 +1,11 @@
 # Fake Store · Tienda y API de productos
 
+`python` · `fastapi` · `sqlmodel` · `html` · `ecommerce`
+
+> Compara los datos del catálogo que presenta la tienda con los campos de producto de la API.
+
+[Ejecutar en local](#ejecutar-en-local) · [Datos de demostración](#datos-de-demostración) · [Organización](#organización) · [Verificar el flujo](#verificar-el-flujo)
+
 Prototipo de tienda con una interfaz HTML y una API **FastAPI + SQLModel + SQLite**. Incluye recursos para productos, categorías, usuarios y comentarios.
 
 ## Ejecutar en local
